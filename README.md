@@ -1,58 +1,56 @@
-# 🍵 Tea Station – Multi-Page Website
+# 🇮🇹 Italian Course – Landing Page
 
-A multi-page website for a fictional tea brand, built with **HTML, CSS and vanilla JavaScript**
-to practice layout, animations, responsive design and a slide-in navigation menu.
+A one-page landing website for a fictional online Italian language school, built with
+**HTML, CSS and Bootstrap 5** to practice layout design, Bootstrap components and
+hover animations.
 
-> ⚠️ This is a practice project. The brand, products, prices and contact details are fictional.
+> ⚠️ This is a practice project. The school, teachers, prices, testimonials and contact details are fictional.
 
 🔗 **Live demo:** _add your link here_
 
-## Pages
-- **Home**: hero banner, skills, about, products and contact sections
-- **Skills**: four feature cards (made in US, relaxation, energy, family recipe)
-- **About**: story of the tea station with an image hover effect
-- **Products**: product inventory with images and prices
+## Sections
+- **Navbar**: logo, navigation links, dropdown menu and a contact button
+- **Hero**: headline, short description and a call-to-action phone button
+- **Feature cards**: live classes, online activities and learning experience
+- **Image carousel**: Bootstrap carousel with fade effect
+- **About and Why Choose Us**: statistics (students, teachers, courses) and a benefits list
+- **What We Offer**: image cards with overlay text
+- **Testimonials**: learner reviews in an auto-playing carousel
+- **Courses**: four course cards (Beginners, Conversational, Business, Kids) with prices
+- **Programs and Seminars**: live, blended and self-guided learning options
+- **Team**: teacher cards in a two-slide carousel with social icons
+- **Contact form and footer**: contact details, newsletter subscription and links
 
 ## Features
-- Full-screen hero banner with a fixed background image and entrance animations
-- Slide-in side navigation menu toggled with JavaScript
-- Hover effects on skill cards, images and links
-- Contact form connected to Formspree
-- Responsive layout for mobile, tablet and desktop using media queries
-- Consistent design with CSS variables (colors, fonts, transitions)
+- Bootstrap grid, navbar, dropdown, cards and three carousels
+- Custom hover and transition effects (card lift, image zoom, button movement)
+- Custom underline-style form inputs
+- Font Awesome icons
 
 ## Technologies
 - HTML5
-- CSS3 (custom properties, keyframe animations, media queries, floats)
-- JavaScript (DOM manipulation and event listeners)
-- Font Awesome 7
-- Google Fonts (Catamaran, Grand Hotel)
-- Formspree
+- CSS3 (custom styles, transitions, hover effects)
+- Bootstrap 5.3
+- Font Awesome
 
 ## Project Structure
 ```
 ├── index.html
-├── skills.html
-├── about.html
-├── product.html
-├── style.css
-├── app.js
-├── images_tea/
-└── fontawesome-free-7.3.1-web/
+├── logo-image.jpg
+└── (images used by the page)
 ```
 
 ## Getting Started
 ```bash
-git clone https://github.com/USERNAME/tea-station-website.git
+git clone https://github.com/USERNAME/italian-course-website.git
 ```
 Then open `index.html` in your browser.
 
 ## What I Learned
-- Building a multi-page site with a shared header, navigation and footer
-- Using CSS variables to keep the design consistent
-- Creating animations with `@keyframes`
-- Toggling UI elements with JavaScript (`classList.add` / `classList.remove`)
-- Making layouts responsive with media queries
+- Building a long landing page with the Bootstrap grid and components
+- Working with carousels, dropdowns and cards
+- Adding hover effects and transitions with CSS
+- Styling forms and layering text over images
 
 ## Author
 **Roaa Alali**
